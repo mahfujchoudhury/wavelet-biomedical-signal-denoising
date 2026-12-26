@@ -1,0 +1,29 @@
+# Large raw biomedical datasets (download instructions in data/README.md)
+data/ecg/*.csv
+data/ecg/*.txt
+data/ecg/*.dat
+data/ecg/*.hea
+data/ecg/*.atr
+data/eeg/*.edf
+data/eeg/*.edf.event
+data/emg/*.dat
+data/emg/*.hea
+*.zip
+*.tar.gz
+
+# MATLAB temporary, autosave, and binary workspace files
+*.asv
+*.autosave
+*.mat
+*.mex*
+*.slxc
+*.log
+
+# Excel temporary lock files
+~$*.xlsx
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
